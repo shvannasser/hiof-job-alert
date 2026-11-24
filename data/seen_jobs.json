@@ -251,6 +251,56 @@
           "error": null
         }
       }
+    },
+    "jobbnorge:310965": {
+      "title": "Vikariat som studieveileder/praksiskonsulent i Seksjon for studentoppfølging",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/310965",
+      "source": "jobbnorge",
+      "published_date": "2026-11-24",
+      "published_time": null,
+      "department": "Halden / Kråkerøy",
+      "deadline": "08.12.2026",
+      "first_seen_at": "2026-11-24T09:01:07+00:00",
+      "baseline": false,
+      "notifications": {
+        "discord": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-11-24T09:01:08+00:00",
+          "error": null
+        },
+        "ntfy": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-11-24T09:01:08+00:00",
+          "error": null
+        }
+      }
+    },
+    "jobbnorge:311102": {
+      "title": "Førsteamanuensis/høgskolelektor- Akuttsykepleier",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/311102",
+      "source": "jobbnorge",
+      "published_date": "2026-11-23",
+      "published_time": null,
+      "department": "Institutt for sykepleie, helse og bioingeniørfag (SHB), Kråkerøy",
+      "deadline": "20.12.2026",
+      "first_seen_at": "2026-11-24T09:01:07+00:00",
+      "baseline": false,
+      "notifications": {
+        "discord": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-11-24T09:01:08+00:00",
+          "error": null
+        },
+        "ntfy": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-11-24T09:01:08+00:00",
+          "error": null
+        }
+      }
     }
   }
 }
