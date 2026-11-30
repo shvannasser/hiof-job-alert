@@ -351,6 +351,31 @@
           "error": null
         }
       }
+    },
+    "jobbnorge:312535": {
+      "title": "Førsteamanuensis/førstelektor- Psykisk helsearbeid",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/312535",
+      "source": "jobbnorge",
+      "published_date": "2026-11-30",
+      "published_time": null,
+      "department": "Institutt for sykepleie, helse og bioingeniørfag (SHB), Kråkerøy",
+      "deadline": "27.12.2026",
+      "first_seen_at": "2026-11-30T09:01:10+00:00",
+      "baseline": false,
+      "notifications": {
+        "discord": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-11-30T09:01:11+00:00",
+          "error": null
+        },
+        "ntfy": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-11-30T09:01:11+00:00",
+          "error": null
+        }
+      }
     }
   }
 }
