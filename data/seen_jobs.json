@@ -376,6 +376,56 @@
           "error": null
         }
       }
+    },
+    "jobbnorge:312306": {
+      "title": "Førstelektor/førsteamanuensis - Simuleringssenteret",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/312306",
+      "source": "jobbnorge",
+      "published_date": "2026-12-08",
+      "published_time": null,
+      "department": "Fakultet for helse, velferd og organisasjon (HVO), Kråkerøy",
+      "deadline": "10.01.2027",
+      "first_seen_at": "2026-12-09T09:01:13+00:00",
+      "baseline": false,
+      "notifications": {
+        "discord": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-09T09:01:14+00:00",
+          "error": null
+        },
+        "ntfy": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-09T09:01:15+00:00",
+          "error": null
+        }
+      }
+    },
+    "jobbnorge:312929": {
+      "title": "Førsteamanuensis - Barnevern",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/312929",
+      "source": "jobbnorge",
+      "published_date": "2026-12-08",
+      "published_time": null,
+      "department": "Institutt for velferd, ledelse og organisasjon (VLO), Kråkerøy",
+      "deadline": "10.01.2027",
+      "first_seen_at": "2026-12-09T09:01:13+00:00",
+      "baseline": false,
+      "notifications": {
+        "discord": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-09T09:01:15+00:00",
+          "error": null
+        },
+        "ntfy": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-09T09:01:15+00:00",
+          "error": null
+        }
+      }
     }
   }
 }
