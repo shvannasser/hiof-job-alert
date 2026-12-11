@@ -426,6 +426,81 @@
           "error": null
         }
       }
+    },
+    "jobbnorge:312934": {
+      "title": "Førsteamanuensis i psykisk helsearbeid og rus- Vernepleie",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/312934",
+      "source": "jobbnorge",
+      "published_date": "2026-12-10",
+      "published_time": null,
+      "department": "Institutt for velferd, ledelse og organisasjon (VLO), Kråkerøy",
+      "deadline": "10.01.2027",
+      "first_seen_at": "2026-12-11T09:01:26+00:00",
+      "baseline": false,
+      "notifications": {
+        "discord": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-11T09:01:26+00:00",
+          "error": null
+        },
+        "ntfy": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-11T09:01:27+00:00",
+          "error": null
+        }
+      }
+    },
+    "jobbnorge:313137": {
+      "title": "Høgskolelektor i rettsvitenskap - Vernepleie",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/313137",
+      "source": "jobbnorge",
+      "published_date": "2026-12-10",
+      "published_time": null,
+      "department": "Institutt for velferd, ledelse og organisasjon (VLO), Kråkerøy",
+      "deadline": "17.01.2027",
+      "first_seen_at": "2026-12-11T09:01:26+00:00",
+      "baseline": false,
+      "notifications": {
+        "discord": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-11T09:01:26+00:00",
+          "error": null
+        },
+        "ntfy": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-11T09:01:27+00:00",
+          "error": null
+        }
+      }
+    },
+    "jobbnorge:313152": {
+      "title": "Førsteamanuensis i sosialt arbeid",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/313152",
+      "source": "jobbnorge",
+      "published_date": "2026-12-10",
+      "published_time": null,
+      "department": "Institutt for velferd, ledelse og organisasjon (VLO), Kråkerøy",
+      "deadline": "17.01.2027",
+      "first_seen_at": "2026-12-11T09:01:26+00:00",
+      "baseline": false,
+      "notifications": {
+        "discord": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-11T09:01:26+00:00",
+          "error": null
+        },
+        "ntfy": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-11T09:01:27+00:00",
+          "error": null
+        }
+      }
     }
   }
 }
