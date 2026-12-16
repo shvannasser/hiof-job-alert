@@ -501,6 +501,56 @@
           "error": null
         }
       }
+    },
+    "jobbnorge:311350": {
+      "title": "Høgskolelektor/høgskolelærer PPUY",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/311350",
+      "source": "jobbnorge",
+      "published_date": "2026-12-15",
+      "published_time": null,
+      "department": "Institutt for pedagogikk, IKT og læring (PIL), Halden",
+      "deadline": "03.01.2027",
+      "first_seen_at": "2026-12-16T09:01:16+00:00",
+      "baseline": false,
+      "notifications": {
+        "discord": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-16T09:01:17+00:00",
+          "error": null
+        },
+        "ntfy": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-16T09:01:17+00:00",
+          "error": null
+        }
+      }
+    },
+    "https://www.hiof.no/om/jobb/jobber-for-studenter/forskningsassistent.html": {
+      "title": "Midlertidig, timebasert arbeid som forskningsassistent – Observasjon i klasserommet i barnehagen",
+      "url": "https://www.hiof.no/om/jobb/jobber-for-studenter/forskningsassistent.html",
+      "source": "hiof-studentstillinger",
+      "published_date": "2026-12-15",
+      "published_time": "13:00",
+      "department": null,
+      "deadline": null,
+      "first_seen_at": "2026-12-16T09:01:16+00:00",
+      "baseline": false,
+      "notifications": {
+        "discord": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-16T09:01:17+00:00",
+          "error": null
+        },
+        "ntfy": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-16T09:01:17+00:00",
+          "error": null
+        }
+      }
     }
   }
 }
