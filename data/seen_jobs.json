@@ -551,6 +551,31 @@
           "error": null
         }
       }
+    },
+    "jobbnorge:313516": {
+      "title": "Førsteamanuensis - Arbeid- og velferdsfag",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/313516",
+      "source": "jobbnorge",
+      "published_date": "2026-12-17",
+      "published_time": null,
+      "department": "Institutt for velferd, ledelse og organisasjon (VLO), Kråkerøy",
+      "deadline": "24.01.2027",
+      "first_seen_at": "2026-12-18T09:01:18+00:00",
+      "baseline": false,
+      "notifications": {
+        "discord": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-18T09:01:18+00:00",
+          "error": null
+        },
+        "ntfy": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-18T09:01:19+00:00",
+          "error": null
+        }
+      }
     }
   }
 }
