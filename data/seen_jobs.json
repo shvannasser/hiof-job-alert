@@ -576,6 +576,31 @@
           "error": null
         }
       }
+    },
+    "jobbnorge:313511": {
+      "title": "Liker du kombinasjonen av økonomiske analyser, rådgivning og prosjektarbeid?",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/313511",
+      "source": "jobbnorge",
+      "published_date": "2026-12-21",
+      "published_time": null,
+      "department": "Økonomiavdeling (fra 2024), Halden",
+      "deadline": "11.01.2027",
+      "first_seen_at": "2026-12-21T09:01:13+00:00",
+      "baseline": false,
+      "notifications": {
+        "discord": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-21T09:01:14+00:00",
+          "error": null
+        },
+        "ntfy": {
+          "status": "sent",
+          "attempts": 1,
+          "updated_at": "2026-12-21T09:01:14+00:00",
+          "error": null
+        }
+      }
     }
   }
 }
